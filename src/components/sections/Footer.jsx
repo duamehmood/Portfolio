@@ -12,10 +12,10 @@ const Footer = () => {
             <a href="https://github.com/duamehmood" target="_blank">
             <RiGithubFill className=' p-1 border-1 rounded-full size-8 hover:text-white' />
             </a>
-            <a href="https://www.linkedin.com/in/duamehmood/" target="_blank">
+            <a href="https://www.linkedin.com/in/dua-mehmood-3795ba388?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
             <RiLinkedinBoxFill className=' p-1 border-1 rounded-full size-8 hover:text-blue-500' />
             </a>
-            <a href="https://wa.me/03261889693" target="_blank">
+            <a href="https://wa.me/+923261889693" target="_blank">
             <RiWhatsappLine className=' p-1 border-1 rounded-full size-8 hover:text-green-500' />
             </a>
           </div>
