@@ -1,13 +1,31 @@
 
 import ProjectCard from "../utils/ProjectCard"
-import { RiBootstrapFill, RiCss3Fill, RiEyeLine, RiHtml5Fill, RiJavascriptFill, RiReactjsLine, RiTailwindCssFill, RiDatabaseFill, RiServerFill } from "@remixicon/react"
+import { RiBootstrapFill, RiCss3Fill, RiEyeLine, RiHtml5Fill, RiJavascriptFill, RiReactjsLine, RiTailwindCssFill, RiDatabaseFill, RiServerFill, RiNextjsLine } from "@remixicon/react"
 import { Link } from 'react-router-dom';
 
 const RecentProjects = () => {
 
   const projectsData = [
+
     {
       id: 1,
+      title: "RentStuff",
+      desc: "A peer-to-peer circular economical marketplace for renting and reselling second-hand goods. Save money, declutter your home, and earn from the items you no longer use.",
+      image: "/rentstuff.png",
+      tech: ["html", "tailwind", "javascript", "nextjs", "django", "postgresql"],
+      icons: [
+        <RiHtml5Fill className="text-orange-600" />,
+        <RiTailwindCssFill className="text-teal-400" />,
+        <RiJavascriptFill className="text-yellow-400" />,
+        <RiReactjsLine className="text-blue-300" />,
+        <RiServerFill className="text-green-600" />,
+        <RiDatabaseFill className="text-gray-500" />,
+        <RiNextjsLine className="text-black" />
+      ],
+      liveLink: "https://rent-stuff.app/",
+    },
+    {
+      id: 2,
       title: "MediConnect",
       desc: "Architected a full-stack healthcare platform supporting secure appointment workflows and role-based access, improving simulated end-to-end booking efficiency by 50%. Integrated Django Auth and Google OAuth for secure session management.",
       image: "/mediconnect.png",
@@ -22,7 +40,7 @@ const RecentProjects = () => {
       liveLink: "http://duamehmood.pythonanywhere.com/",
     },
     {
-      id: 2,
+      id: 3,
       title: "CityFix",
       desc: "Civic tech platform supporting real-time crowd-sourced issue tracking and a community upvote system. Implemented secure role-based dashboards and admin panels, streamlining user session management and municipal task workflows.",
       image: "/cityfix.png",
@@ -37,9 +55,9 @@ const RecentProjects = () => {
       liveLink: "http://cityfix.pythonanywhere.com/",
     },
     {
-      id: 3,
+      id: 4,
       title: "Finect",
-      desc: "Financial dashboard built with a modular React architecture that accelerated feature iteration and reduced UI development time by 25%, delivering clean client-side data rendering.",
+      desc: "Financial dashboard built with a modular React architecture that accelerated feature iteration and significantly reduced overall UI development time by 25%, delivering clean client-side data rendering.",
       image: "/finect.png",
       tech: ["html", "tailwind", "javascript", "react"],
       icons: [
@@ -50,20 +68,7 @@ const RecentProjects = () => {
       ],
       liveLink: "https://finect.vercel.app/",
     },
-    {
-      id: 4,
-      title: "MovieDB",
-      desc: "API-driven movie encyclopedia consuming third-party RESTful services to map, filter, and display detailed real-time genres, language metrics, and user ratings.",
-      image: "/moviedb.png",
-      tech: ["html", "javascript", "bootstrap", "react"],
-      icons: [
-        <RiReactjsLine className="text-blue-300" />,
-        <RiBootstrapFill className="text-purple-700" />,
-        <RiJavascriptFill className="text-yellow-400" />,
-        <RiHtml5Fill className="text-orange-600" />,
-      ],
-      liveLink: "https://movie-db-dm-sigma.vercel.app",
-    }
+
   ];
 
   return (
